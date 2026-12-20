@@ -50,6 +50,26 @@
     margin:10px 0 14px 0;
     letter-spacing:1px;
   }
+  .tabbar{
+    display:flex;
+    gap:1px;
+    margin:0 0 18px 0;
+  }
+  .tab-btn{
+    flex:1;
+    font-family:'Press Start 2P',monospace;
+    font-size:12px;
+    padding:12px 6px;
+    background:#02140a;
+    color:var(--green-dim);
+    border:2px solid var(--green-dim);
+    cursor:pointer;
+  }
+  .tab-btn.active{
+    background:linear-gradient(180deg,#8affab,#2bff5e 55%,#12c93e);
+    color:#000;
+    border-color:var(--green-dark);
+  }
   .card{
     background:linear-gradient(180deg,#031a0b,#010a03);
     border:2px solid var(--green-dim);
@@ -131,7 +151,13 @@
     <div class="microcode" aria-label="MICROCODE"><span>M</span><span>I</span><span>C</span><span>R</span><span>O</span><span>C</span><span>O</span><span>D</span><span>E</span></div>
   </header>
 
-  <h2 class="section">THE APPS</h2>
+  <div class="tabbar">
+    <button class="tab-btn active" id="tab-apps" onclick="showTab('apps')">THE APPS</button>
+    <button class="tab-btn" id="tab-games" onclick="showTab('games')">GAMES</button>
+  </div>
+
+  <h2 class="section" id="apps-heading">THE APPS</h2>
+  <h2 class="section" id="games-heading" hidden>GAMES</h2>
 
   <div class="card"><h3>GEEZR</h3><span class="tag live">LIVE</span><p>Makes life easier for seniors.</p><a class="open-btn" href="https://muse.ai/s/geezr-xexa6xg8xtxyx0gxdxm/bUOBzcCJrVSH6kLOpN8TOBU26mObXEfXpKYrh59HGlE">OPEN GEEZR</a></div>
 
@@ -157,21 +183,21 @@
 
   <div class="card"><h3>AFK</h3><span class="tag live">LIVE</span><p>Pick safe foods, get recipes that fit.</p><a class="open-btn" href="https://muse.ai/s/afk-share-xkxg73xh8xoy5xwxu/V31AiJs0dguIzwxucilRWZvpquoH5Hv0PWNmbqdWpcY">OPEN AFK</a></div>
 
-  <div class="card"><h3>TONY THE PLUMBER</h3><span class="tag live">LIVE</span><p>A side scrolling platformer game.</p><a class="open-btn" href="https://muse.ai/s/tony-the-plumber-xih7dxclxyxbrwq/hJkC5iwDq-pHeaLZlYr-Prgs5dc8fVDi7oPmpeB7su0">OPEN TONY THE PLUMBER</a></div>
+  <div class="card game"><h3>TONY THE PLUMBER</h3><span class="tag live">LIVE</span><p>A side scrolling platformer game.</p><a class="open-btn" href="https://muse.ai/s/tony-the-plumber-xih7dxclxyxbrwq/hJkC5iwDq-pHeaLZlYr-Prgs5dc8fVDi7oPmpeB7su0">OPEN TONY THE PLUMBER</a></div>
 
-  <div class="card"><h3>TONY'S DOWNHILL BLAST</h3><span class="tag live">LIVE</span><p>A downhill distance game where Tony bounces down a hill on fart boosts.</p><a class="open-btn" href="https://muse.ai/s/tony-s-downhill-blast-zxp7ep3hxs1xvxh/I4vHyCD9obqOUdQ_LeorDBYfI1QUm38si9xAbTUpiR0">OPEN TONY'S DOWNHILL BLAST</a></div>
+  <div class="card game"><h3>TONY'S DOWNHILL BLAST</h3><span class="tag live">LIVE</span><p>A downhill distance game where Tony bounces down a hill on fart boosts.</p><a class="open-btn" href="https://muse.ai/s/tony-s-downhill-blast-zxp7ep3hxs1xvxh/I4vHyCD9obqOUdQ_LeorDBYfI1QUm38si9xAbTUpiR0">OPEN TONY'S DOWNHILL BLAST</a></div>
 
-  <div class="card"><h3>DOOK HITS THE FAN</h3><span class="tag live">LIVE</span><p>A slingshot physics game.</p><a class="open-btn" href="https://muse.ai/s/dook-smellington-angry-fling-xfh7dxcm0xdjxtl/fTdSMv2kqi-0COu5VWNY6HIcMb1jJgOXumNRiHNEmtg">OPEN DOOK HITS THE FAN</a></div>
+  <div class="card game"><h3>DOOK HITS THE FAN</h3><span class="tag live">LIVE</span><p>A slingshot physics game.</p><a class="open-btn" href="https://muse.ai/s/dook-smellington-angry-fling-xfh7dxcm0xdjxtl/fTdSMv2kqi-0COu5VWNY6HIcMb1jJgOXumNRiHNEmtg">OPEN DOOK HITS THE FAN</a></div>
 
-  <div class="card"><h3>DOOK SMELLINGTON PINBALL</h3><span class="tag live">LIVE</span><p>A pinball game.</p><a class="open-btn" href="https://muse.ai/s/dook-smellington-pinball-xmh7dxclxvxtxbxhc/TnvIZJa_pUvbuulVeMz6jIO1HHxDnYWUN4BMY7brSpA">OPEN DOOK SMELLINGTON PINBALL</a></div>
+  <div class="card game"><h3>DOOK SMELLINGTON PINBALL</h3><span class="tag live">LIVE</span><p>A pinball game.</p><a class="open-btn" href="https://muse.ai/s/dook-smellington-pinball-xmh7dxclxvxtxbxhc/TnvIZJa_pUvbuulVeMz6jIO1HHxDnYWUN4BMY7brSpA">OPEN DOOK SMELLINGTON PINBALL</a></div>
 
-  <div class="card"><h3>DOOK SMELLINGTON MEGA FLUSH SLOTS</h3><span class="tag live">LIVE</span><p>A slot machine game.</p><a class="open-btn" href="https://muse.ai/s/dook-smellington-mega-flush-slots-xjv7dxcm7xqxsxlh/iB4eoe11H6rcW6PseItzt9f_K6D7an_sDBU1mrT3Noc">OPEN DOOK SMELLINGTON MEGA FLUSH SLOTS</a></div>
+  <div class="card game"><h3>DOOK SMELLINGTON MEGA FLUSH SLOTS</h3><span class="tag live">LIVE</span><p>A slot machine game.</p><a class="open-btn" href="https://muse.ai/s/dook-smellington-mega-flush-slots-xjv7dxcm7xqxsxlh/iB4eoe11H6rcW6PseItzt9f_K6D7an_sDBU1mrT3Noc">OPEN DOOK SMELLINGTON MEGA FLUSH SLOTS</a></div>
 
-  <div class="card"><h3>DOOK SMELLINGTON SEWER BASE BUILDER</h3><span class="tag live">LIVE</span><p>Build your own sewer base.</p><a class="open-btn" href="https://muse.ai/s/dook-smellington-sewer-base-builder-kxo7dxcm2ddxxo/X4L8amDICrVjV0Edf0rt5EBRuqrjcUFk8yB4rfmDJbI">OPEN DOOK SMELLINGTON SEWER BASE BUILDER</a></div>
+  <div class="card game"><h3>DOOK SMELLINGTON SEWER BASE BUILDER</h3><span class="tag live">LIVE</span><p>Build your own sewer base.</p><a class="open-btn" href="https://muse.ai/s/dook-smellington-sewer-base-builder-kxo7dxcm2ddxxo/X4L8amDICrVjV0Edf0rt5EBRuqrjcUFk8yB4rfmDJbI">OPEN DOOK SMELLINGTON SEWER BASE BUILDER</a></div>
 
-  <div class="card"><h3>DOOK SMELLINGTON SEWER BOARD GAME</h3><span class="tag live">LIVE</span><p>A board game.</p><a class="open-btn" href="https://muse.ai/s/dook-smellington-sewer-board-game-sh7dxcm9qxmxpk/cjwwKx9ZY1nBBqOIr6nKFwJ-4UPiQMlWLw5jyOUrCy4">OPEN DOOK SMELLINGTON SEWER BOARD GAME</a></div>
+  <div class="card game"><h3>DOOK SMELLINGTON SEWER BOARD GAME</h3><span class="tag live">LIVE</span><p>A board game.</p><a class="open-btn" href="https://muse.ai/s/dook-smellington-sewer-board-game-sh7dxcm9qxmxpk/cjwwKx9ZY1nBBqOIr6nKFwJ-4UPiQMlWLw5jyOUrCy4">OPEN DOOK SMELLINGTON SEWER BOARD GAME</a></div>
 
-  <div class="card"><h3>DOOK MATCH</h3><span class="tag live">LIVE</span><p>A match-3 puzzle game.</p><a class="open-btn" href="https://muse.ai/s/dook-match-bc7eoxoxn8vxcxj/ZNd3vUS20Yo62oC2vKLu0QFeJj79Wii5qLoXcvmC5V8">OPEN DOOK MATCH</a></div>
+  <div class="card game"><h3>DOOK MATCH</h3><span class="tag live">LIVE</span><p>A match-3 puzzle game.</p><a class="open-btn" href="https://muse.ai/s/dook-match-bc7eoxoxn8vxcxj/ZNd3vUS20Yo62oC2vKLu0QFeJj79Wii5qLoXcvmC5V8">OPEN DOOK MATCH</a></div>
 
   <div class="card"><h3>ONE COUNTRY</h3><span class="tag live">LIVE</span><p>Help for adults with ADHD.</p><a class="open-btn" href="https://muse.ai/s/one-country-oxz7ec7xe6xp1xa/v7katvYfnWru0Mfjlj9Hiol-lxPRU0GE9-PvT_Pw3Qo">OPEN ONE COUNTRY</a></div>
 
@@ -184,5 +210,19 @@
     <div class="credit">MADE BY APEXX MICROCODE<br>LAS VEGAS, NEVADA</div>
   </footer>
 </div>
+<script>
+function showTab(which){
+  var apps = which === 'apps';
+  document.querySelectorAll('.card').forEach(function(c){
+    var isGame = c.classList.contains('game');
+    c.style.display = (isGame !== apps) ? '' : 'none';
+  });
+  document.getElementById('apps-heading').hidden = !apps;
+  document.getElementById('games-heading').hidden = apps;
+  document.getElementById('tab-apps').classList.toggle('active', apps);
+  document.getElementById('tab-games').classList.toggle('active', !apps);
+}
+showTab('apps');
+</script>
 </body>
 </html>
