@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apexx Microcode</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#000000;
+    --green:#2bff5e;
+    --green-dim:#17b83f;
+    --green-dark:#0a3d1a;
+    --ink:#c9ffd4;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    background:var(--bg);
+    color:var(--green);
+    font-family:'VT323',monospace;
+    min-height:100vh;
+    padding:24px 14px 0 14px;
+  }
+  .wrap{max-width:520px;margin:0 auto;}
+  header{text-align:center;margin-bottom:26px;}
+  header img.wordmark{
+    width:100%;
+    max-width:520px;
+    image-rendering:pixelated;
+    display:block;
+    margin:0 auto;
+  }
+  .microcode{
+    font-family:'Press Start 2P',monospace;
+    font-weight:900;
+    color:var(--green);
+    font-size:clamp(18px,6.2vw,34px);
+    display:flex;
+    justify-content:space-between;
+    max-width:520px;
+    margin:6px auto 0 auto;
+    text-shadow:0 0 6px rgba(43,255,94,.55);
+  }
+  h2.section{
+    font-family:'Press Start 2P',monospace;
+    font-size:15px;
+    color:var(--green);
+    margin:10px 0 14px 0;
+    letter-spacing:1px;
+  }
+  .card{
+    background:linear-gradient(180deg,#031a0b,#010a03);
+    border:2px solid var(--green-dim);
+    padding:14px 14px 12px 14px;
+    margin-bottom:14px;
+  }
+  .card h3{
+    font-family:'Press Start 2P',monospace;
+    font-size:13px;
+    line-height:1.6;
+    color:var(--green);
+    display:inline;
+  }
+  .tag{
+    font-family:'Press Start 2P',monospace;
+    font-size:8px;
+    padding:4px 6px;
+    margin-left:8px;
+    vertical-align:middle;
+    white-space:nowrap;
+  }
+  .tag.live{
+    background:linear-gradient(180deg,#8affab,#2bff5e 55%,#12c93e);
+    color:#000;
+  }
+  .tag.notlinked{
+    background:#02140a;
+    color:var(--green-dim);
+    border:1px solid var(--green-dim);
+  }
+  .card p{
+    color:var(--ink);
+    font-size:21px;
+    line-height:1.25;
+    margin:9px 0 12px 0;
+  }
+  .open-btn{
+    display:block;
+    text-align:center;
+    text-decoration:none;
+    font-family:'Press Start 2P',monospace;
+    font-size:11px;
+    line-height:1.5;
+    padding:11px 8px;
+    background:linear-gradient(180deg,#8affab,#2bff5e 55%,#12c93e);
+    color:#000;
+    border:2px solid var(--green-dark);
+  }
+  .open-btn.disabled{
+    background:#02140a;
+    color:var(--green-dim);
+    border:2px solid var(--green-dim);
+  }
+  footer{
+    text-align:center;
+    padding:20px 0 26px 0;
+  }
+  footer .contact{
+    font-size:22px;
+    margin-bottom:14px;
+  }
+  footer .contact a{
+    color:var(--green);
+    text-decoration:none;
+    margin:0 10px;
+  }
+  footer .credit{
+    font-family:'Press Start 2P',monospace;
+    font-size:10px;
+    line-height:2;
+    color:var(--green-dim);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="wordmark" src="apexx-wordmark.png" alt="Apexx Microcode">
+    <div class="microcode" aria-label="MICROCODE"><span>M</span><span>I</span><span>C</span><span>R</span><span>O</span><span>C</span><span>O</span><span>D</span><span>E</span></div>
+  </header>
+
+  <h2 class="section">THE APPS</h2>
+
+  <div class="card"><h3>GEEZR</h3><span class="tag live">LIVE</span><p>Makes life easier for seniors.</p><a class="open-btn" href="https://muse.ai/s/geezr-xexa6xg8xtxyx0gxdxm/bUOBzcCJrVSH6kLOpN8TOBU26mObXEfXpKYrh59HGlE">OPEN GEEZR</a></div>
+
+  <div class="card"><h3>AUTASTIC</h3><span class="tag live">LIVE</span><p>Help for those on the spectrum.</p><a class="open-btn" href="https://muse.ai/s/autastic-share-x0xl6xyx0ovj10b/t9V9tMtMmxxmpAdYx1F3kM-AREEBvEAknEdmSCNe0yQ">OPEN AUTASTIC</a></div>
+
+  <div class="card"><h3>MEDIKL</h3><span class="tag live">LIVE</span><p>Keeps medical records straight, for frequent flyers and everyone else.</p><a class="open-btn" href="https://muse.ai/s/medikl-prototype-xxxk6xhdixvcxf4l/oVDqXf2eG2yEtxmFcQ0DQZD4QDCTGmS-3yYS1aKtCLY">OPEN MEDIKL</a></div>
+
+  <div class="card"><h3>XPECTING</h3><span class="tag live">LIVE</span><p>For expecting mothers, from the first positive test through toddlerhood.</p><a class="open-btn" href="https://muse.ai/s/xpecting-xem6xuxlvrgrhxu/Fl173Ob83FfjeEACwKqAiuimZKxeCzrJayNeTHs9Dv0">OPEN XPECTING</a></div>
+
+  <div class="card"><h3>SPESHL</h3><span class="tag live">LIVE</span><p>Makes life easier for special needs families.</p><a class="open-btn" href="https://muse.ai/s/speshl-qr6xvoxjxuxuvva/vwkCRrBGWt7BVJ42jmM3g98Dc_Ltksfw6Cxe2HNiqVw">OPEN SPESHL</a></div>
+
+  <div class="card"><h3>APEXX CONNECTOR</h3><span class="tag notlinked">NOT LINKED</span><p>Two phones, sharing the same files.</p><span class="open-btn disabled">NOT LINKED YET</span></div>
+
+  <div class="card"><h3>KITCHEN CALENDAR</h3><span class="tag live">LIVE</span><p>Keeps your kids' health, school, and emergency info straight.</p><a class="open-btn" href="https://muse.ai/s/parentastic-xrxm7eobxbzxmxaz/uNi_mJudReNXIs3FMKjDdQvx6XQXDEtyLmBxjnOJ3So">OPEN KITCHEN CALENDAR</a></div>
+
+  <div class="card"><h3>PET LIFE</h3><span class="tag live">LIVE</span><p>Everything about your pet, in one place.</p><a class="open-btn" href="https://muse.ai/s/pet-life-xbz6xvrhxzxy5xcxd/naJBvTLe56e9JWBmFutbWfdGBtdmaWWpg_R04W8XgUI">OPEN PET LIFE</a></div>
+
+  <div class="card"><h3>TRACKR</h3><span class="tag notlinked">NOT LINKED</span><p>What the world's best traders are doing, all public, in one feed.</p><span class="open-btn disabled">NOT LINKED YET</span></div>
+
+  <div class="card"><h3>NEUDI</h3><span class="tag live">LIVE</span><p>Where neurodivergent people meet and connect.</p><a class="open-btn" href="https://muse.ai/s/neudi-sketch-gxh7eogxtxnxt1c/_qb_wzA2Wv7Lsp2kFPyR42JxpJx7H5y0HZgCOQ-vZZ0">OPEN NEUDI</a></div>
+
+  <div class="card"><h3>MENTL</h3><span class="tag live">LIVE</span><p>A mental health app.</p><a class="open-btn" href="https://muse.ai/s/mentl-xuxd7dxbxxxpxcbxcy/2AExex107ZRrha88-xDZY7MoU4Lwzc9-_8REOwDQIjQ">OPEN MENTL</a></div>
+
+  <div class="card"><h3>AFK</h3><span class="tag live">LIVE</span><p>Pick safe foods, get recipes that fit.</p><a class="open-btn" href="https://muse.ai/s/afk-share-xkxg73xh8xoy5xwxu/V31AiJs0dguIzwxucilRWZvpquoH5Hv0PWNmbqdWpcY">OPEN AFK</a></div>
+
+  <div class="card"><h3>TONY THE PLUMBER</h3><span class="tag live">LIVE</span><p>A side scrolling platformer game.</p><a class="open-btn" href="https://muse.ai/s/tony-the-plumber-xih7dxclxyxbrwq/hJkC5iwDq-pHeaLZlYr-Prgs5dc8fVDi7oPmpeB7su0">OPEN TONY THE PLUMBER</a></div>
+
+  <div class="card"><h3>TONY'S DOWNHILL BLAST</h3><span class="tag live">LIVE</span><p>A downhill distance game where Tony bounces down a hill on fart boosts.</p><a class="open-btn" href="https://muse.ai/s/tony-s-downhill-blast-zxp7ep3hxs1xvxh/I4vHyCD9obqOUdQ_LeorDBYfI1QUm38si9xAbTUpiR0">OPEN TONY'S DOWNHILL BLAST</a></div>
+
+  <div class="card"><h3>DOOK HITS THE FAN</h3><span class="tag live">LIVE</span><p>A slingshot physics game.</p><a class="open-btn" href="https://muse.ai/s/dook-smellington-angry-fling-xfh7dxcm0xdjxtl/fTdSMv2kqi-0COu5VWNY6HIcMb1jJgOXumNRiHNEmtg">OPEN DOOK HITS THE FAN</a></div>
+
+  <div class="card"><h3>DOOK SMELLINGTON PINBALL</h3><span class="tag live">LIVE</span><p>A pinball game.</p><a class="open-btn" href="https://muse.ai/s/dook-smellington-pinball-xmh7dxclxvxtxbxhc/TnvIZJa_pUvbuulVeMz6jIO1HHxDnYWUN4BMY7brSpA">OPEN DOOK SMELLINGTON PINBALL</a></div>
+
+  <div class="card"><h3>DOOK SMELLINGTON MEGA FLUSH SLOTS</h3><span class="tag live">LIVE</span><p>A slot machine game.</p><a class="open-btn" href="https://muse.ai/s/dook-smellington-mega-flush-slots-xjv7dxcm7xqxsxlh/iB4eoe11H6rcW6PseItzt9f_K6D7an_sDBU1mrT3Noc">OPEN DOOK SMELLINGTON MEGA FLUSH SLOTS</a></div>
+
+  <div class="card"><h3>DOOK SMELLINGTON SEWER BASE BUILDER</h3><span class="tag live">LIVE</span><p>Build your own sewer base.</p><a class="open-btn" href="https://muse.ai/s/dook-smellington-sewer-base-builder-kxo7dxcm2ddxxo/X4L8amDICrVjV0Edf0rt5EBRuqrjcUFk8yB4rfmDJbI">OPEN DOOK SMELLINGTON SEWER BASE BUILDER</a></div>
+
+  <div class="card"><h3>DOOK SMELLINGTON SEWER BOARD GAME</h3><span class="tag live">LIVE</span><p>A board game.</p><a class="open-btn" href="https://muse.ai/s/dook-smellington-sewer-board-game-sh7dxcm9qxmxpk/cjwwKx9ZY1nBBqOIr6nKFwJ-4UPiQMlWLw5jyOUrCy4">OPEN DOOK SMELLINGTON SEWER BOARD GAME</a></div>
+
+  <div class="card"><h3>DOOK MATCH</h3><span class="tag live">LIVE</span><p>A match-3 puzzle game.</p><a class="open-btn" href="https://muse.ai/s/dook-match-bc7eoxoxn8vxcxj/ZNd3vUS20Yo62oC2vKLu0QFeJj79Wii5qLoXcvmC5V8">OPEN DOOK MATCH</a></div>
+
+  <div class="card"><h3>ONE COUNTRY</h3><span class="tag live">LIVE</span><p>Help for adults with ADHD.</p><a class="open-btn" href="https://muse.ai/s/one-country-oxz7ec7xe6xp1xa/v7katvYfnWru0Mfjlj9Hiol-lxPRU0GE9-PvT_Pw3Qo">OPEN ONE COUNTRY</a></div>
+
+  <div class="card"><h3>EVERYDAY LEGAL TIPS</h3><span class="tag notlinked">NOT LINKED</span><p>Everyday legal tips and your rights.</p><span class="open-btn disabled">NOT LINKED YET</span></div>
+
+  <div class="card"><h3>SOCIAL SECURITY COMPANION</h3><span class="tag live">LIVE</span><p>How to get on Social Security disability, and how to navigate the system after approval. Totally free.</p><a class="open-btn" href="https://muse.ai/s/social-security-guide-sn7exlwaxtaxd4/RPio7CYUgcovBOgweg4reSgCrhSzGZgrtZPtRo1V6sc">OPEN SOCIAL SECURITY COMPANION</a></div>
+
+  <footer>
+    <div class="contact"><a href="tel:+17252746849">(725) 274-6849</a><a href="mailto:apexxmicrocode@proton.me">apexxmicrocode@proton.me</a></div>
+    <div class="credit">MADE BY APEXX MICROCODE<br>LAS VEGAS, NEVADA</div>
+  </footer>
+</div>
+</body>
+</html>
