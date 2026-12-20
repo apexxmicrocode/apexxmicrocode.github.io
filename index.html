@@ -136,6 +136,10 @@
     text-decoration:none;
     margin:0 10px;
   }
+  .contact-btn{
+    width:100%;
+    margin-bottom:14px;
+  }
   footer .credit{
     font-family:'Press Start 2P',monospace;
     font-size:10px;
@@ -206,7 +210,8 @@
   <div class="card"><h3>SOCIAL SECURITY COMPANION</h3><span class="tag live">LIVE</span><p>How to get on Social Security disability, and how to navigate the system after approval. Totally free.</p><a class="open-btn" href="https://muse.ai/s/social-security-guide-sn7exlwaxtaxd4/RPio7CYUgcovBOgweg4reSgCrhSzGZgrtZPtRo1V6sc">OPEN SOCIAL SECURITY COMPANION</a></div>
 
   <footer>
-    <div class="contact"><a href="tel:+17252746849">(725) 274-6849</a><a href="mailto:apexxmicrocode@proton.me">apexxmicrocode@proton.me</a></div>
+    <button class="tab-btn contact-btn" id="contact-btn" onclick="toggleContact()">CONTACT</button>
+    <div class="contact" id="contact-panel" hidden><a href="tel:+17252746849">(725) 274-6849</a><a href="mailto:apexxmicrocode@proton.me">apexxmicrocode@proton.me</a></div>
     <div class="credit">MADE BY APEXX MICROCODE<br>LAS VEGAS, NEVADA</div>
   </footer>
 </div>
@@ -221,6 +226,12 @@ function showTab(which){
   document.getElementById('games-heading').hidden = apps;
   document.getElementById('tab-apps').classList.toggle('active', apps);
   document.getElementById('tab-games').classList.toggle('active', !apps);
+}
+function toggleContact(){
+  var panel = document.getElementById('contact-panel');
+  var btn = document.getElementById('contact-btn');
+  panel.hidden = !panel.hidden;
+  btn.classList.toggle('active', !panel.hidden);
 }
 showTab('apps');
 </script>
